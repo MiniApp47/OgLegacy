@@ -156,7 +156,7 @@ document.addEventListener("DOMContentLoaded", function () {
       image: "CategJauneUsa.png", // Ton image de catégorie Weed
 
       products: [
-        {
+       /*  {
           id: "BISCOTTI 🍪",
           flag: "🇺🇸",
           name: "BISCOTTI 🍪",
@@ -351,7 +351,7 @@ document.addEventListener("DOMContentLoaded", function () {
               price: 350.0,
             },
           ],
-        },
+        }, */
        
       ],
     },
