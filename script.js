@@ -6,6 +6,62 @@ document.addEventListener("DOMContentLoaded", function () {
   tg.setHeaderColor("#2c2c2e");
   tg.setBackgroundColor("#1c1c1d");
 
+  // === Vérification visuelle à chaque nouvelle ouverture de la mini-app ===
+  // Ce contrôle de rotation est côté client et ne remplace pas une sécurité serveur.
+  const captchaRoot = document.getElementById('og-captcha');
+  const captchaArrow = document.getElementById('og-captcha-arrow');
+  const captchaSlider = document.getElementById('og-captcha-slider');
+  const captchaButton = document.getElementById('og-captcha-verify');
+  const captchaStatus = document.getElementById('og-captcha-status');
+
+  if (captchaRoot && captchaArrow && captchaSlider && captchaButton && captchaStatus) {
+    const startingAngles = [42, 69, 97, 122, 154, 193, 224, 257, 288, 322];
+    let angle = 0;
+    let mistakes = 0;
+    let lockedUntil = 0;
+
+    const resetRotation = () => {
+      angle = startingAngles[Math.floor(Math.random() * startingAngles.length)];
+      captchaSlider.value = '0';
+      captchaArrow.style.transform = `rotate(${angle}deg)`;
+    };
+
+    captchaSlider.addEventListener('input', () => {
+      captchaArrow.style.transform = `rotate(${angle + Number(captchaSlider.value)}deg)`;
+      captchaStatus.textContent = '';
+    });
+
+    captchaButton.addEventListener('click', () => {
+      const remaining = lockedUntil - Date.now();
+      if (remaining > 0) {
+        captchaStatus.textContent = `⏳ Attends ${Math.ceil(remaining / 1000)} secondes.`;
+        return;
+      }
+      const normalized = ((angle + Number(captchaSlider.value)) % 360 + 360) % 360;
+      const difference = Math.min(normalized, 360 - normalized);
+      if (difference <= 10) {
+        captchaStatus.textContent = '✅ Vérification réussie !';
+        captchaStatus.classList.add('success');
+        captchaButton.disabled = true;
+        captchaRoot.classList.add('og-captcha-passed');
+        setTimeout(() => captchaRoot.remove(), 350);
+        return;
+      }
+      mistakes += 1;
+      captchaStatus.classList.remove('success');
+      if (mistakes >= 3) {
+        mistakes = 0;
+        lockedUntil = Date.now() + 30000;
+        captchaStatus.textContent = '⏳ Trois erreurs, réessaie dans 30 secondes.';
+      } else {
+        captchaStatus.textContent = '❌ La flèche n’est pas encore droite.';
+      }
+      resetRotation();
+    });
+    resetRotation();
+  }
+
+
   const progressBar = document.getElementById("myBar");
   const loader = document.getElementById("page-loader");
 
