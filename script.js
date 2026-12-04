@@ -363,7 +363,7 @@ document.addEventListener("DOMContentLoaded", function () {
       image: "CategDouble.png", // Ton image de catégorie Weed
 
       products: [
-        {
+       /*  {
   id: 'Pineaple',
   flag: '🇲🇦',
   name: 'Pineaple 🍍🌴',
@@ -431,128 +431,7 @@ document.addEventListener("DOMContentLoaded", function () {
   tarifs: [
     { weight: '1 olive', price: 100.00 },
   ]
-}, 
-
-{
-          id: "Permanant maker🍬🇺🇸",
-          flag: "🇲🇦",
-          name: "Permanant maker🍬🇺🇸",
-          farm: "TerpValley 🏜️",
-          promoEligible: true,
-          type: "Static",
-          image: "ProductPM.png",
-          video: "VideoPM.mp4",
-          description:   "🍬🇺🇸 PERMANANT MAKER — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs gourmandes américaines. Permanant Maker développe une identité aromatique riche, mêlant notes candy, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍬 Notes sucrées et candy\n 🍓 Fruits rouges et baies\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant candy, fruits rouges et nuances crémeuses. Des notes résineuses et boisées viennent compléter cette composition, rappelant les profils gourmands américains. 🍬🍓\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur candy, nuances fruitées et profondeur résineuse. Permanant Maker se distingue par son profil gourmand et son inspiration américaine. 🍬🇺🇸💎",
-          tarifs: [
-            { weight: "3G", price: 50.0 },
-            { weight: "10G", price: 140.0 },
-          ],
-        },
-        {
-          id: "MelonZ 🍈🍭",
-          flag: "🇲🇦",
-          name: "MelonZ 🍈🍭",
-          farm: "TerpValley 🏜️",
-          promoEligible: true,
-          type: "Static",
-          image: "ProductMZ.png",
-          video: "VideoMZ.mp4",
-          description:   "🍈🍭 MELONZ — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs gourmandes de la pastèque et du melon. MelonZ développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍈 Notes sucrées de melon\n 🍉 Pastèque fraîche et juteuse\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant melon, pastèque et nuances crémeuses. Des notes résineuses et boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🍈🍉\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. MelonZ se distingue par son profil gourmand et son inspiration estivale. 🍈🍭💎",
-          tarifs: [
-            { weight: "3G", price: 50.0 },
-            { weight: "10G", price: 140.0 },
-          ],
-        },
-        {
-          id: "GMO 🧄🧅⛽️",
-          flag: "🇲🇦",
-          name: "GMO 🧄🧅⛽️",
-          farm: "TerpValley 🏜️",
-          promoEligible: true,
-          type: "Static",
-          image: "ProductGMO.png",
-          video: "VideoGMO.mp4",
-          description:   " 🧄🧅 GMO — TERPVALLEY 🏜️\n\n Une sélection Static au profil puissant et résineux, inspirée des saveurs intenses de l’ail et de l’oignon. GMO développe une identité aromatique riche, mêlant notes terreuses, touches épicées et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🧄 Notes d’ail et d’oignon\n 🌿 Fond terreux et résineux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d’une ouverture puissante et résineuse, associant ail, oignon et nuances terreuses. Des notes boisées viennent compléter cette composition, rappelant les profils intenses et authentiques. 🧄🧅\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et intense\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe puissance aromatique, nuances terreuses et profondeur résineuse. GMO se distingue par son profil intense et son inspiration authentique. 🧄🧅⛽️💎",
-          tarifs: [
-            { weight: "3G", price: 50.0 },
-            { weight: "10G", price: 140.0 },
-          ],
-        },
-        {
-          id: "Maracuya 🥭🌴🏖️",
-          flag: "🇲🇦",
-          name: "Maracuya 🥭🌴🏖️",
-          farm: "TerpValley 🏜️",
-          promoEligible: true,
-          type: "Static",
-          image: "ProductM.png",
-          video: "VideoM.mp4",
-          description:   " 🥭🌴🏖️ Maracuya — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs tropicales. Maracuya développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🥭 Notes de maracuya\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant maracuya, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🥭🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Maracuya se distingue par son profil gourmand et son inspiration tropicale. 🥭🌴🏖️💎",
-          tarifs: [
-            { weight: "3G", price: 50.0 },
-            { weight: "10G", price: 140.0 },
-          ],
-        },
-        {
-          id: "MaroccanPeach 🇲🇦🍑🤤",
-          flag: "🇲🇦",
-          name: "MaroccanPeach 🇲🇦🍑🤤",
-          farm: "TerpValley 🏜️",
-          promoEligible: true,
-          type: "Static",
-          image: "ProductMP.png",
-          video: "VideoMP.mov",
-          description:   " 🍑🍑 MaroccanPeach — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs marocaines. MaroccanPeach développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍑 Notes de pêche marocaine\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant pêche, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🍑🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. MaroccanPeach se distingue par son profil gourmand et son inspiration tropicale. 🍑🌴🏖️💎",
-          tarifs: [
-            { weight: "3G", price: 50.0 },
-            { weight: "10G", price: 140.0 },
-          ],
-        },
-        {
-          id: "Fanta 🥤🧡",
-          flag: "🇲🇦",
-          name: "Fanta 🥤🧡",
-          farm: "TerpValley 🏜️",
-          promoEligible: true,
-          type: "Static",
-          image: "ProductF.png",
-          video: "VideoF.mp4",
-          description:   " 🥤🧡 FANTA — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs de la célèbre boisson Fanta. Fanta développe une identité aromatique riche, mêlant notes d’agrumes, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🥤 Notes d’orange et d’agrumes\n 🍬 Douceur sucrée et candy\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant agrumes, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🥤🍊\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Fanta se distingue par son profil gourmand et son inspiration estivale. 🥤🧡💎",
-          tarifs: [
-            { weight: "3G", price: 50.0 },
-            { weight: "10G", price: 140.0 },
-          ],
-        },
-        {
-          id: "sb x gold cherry 🍊🍒🟣✨",
-          flag: "🇲🇦",
-          name: "sb x gold cherry 🍊🍒🟣✨",
-          farm: "TerpValley 🏜️",
-          promoEligible: true,
-          type: "Static",
-          image: "ProductSBG.png",
-          video: "VideoSBG.mp4",
-          description:   " 🍊🍒🟣✨ sb x gold cherry — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs de la célèbre boisson Fanta. Fanta développe une identité aromatique riche, mêlant notes d’agrumes, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍊 Notes d’orange et d’agrumes\n 🍒 Douceur sucrée et candy\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant agrumes, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🍊🍒\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Fanta se distingue par son profil gourmand et son inspiration estivale. 🍊🍒🟣✨",
-          tarifs: [
-            { weight: "3G", price: 50.0 },
-            { weight: "10G", price: 140.0 },
-          ],
-        },
-        {
-          id: "ICC x TropCherry🍦🍒",
-          flag: "🇲🇦",
-          name: "ICC x TropCherry🍦🍒",
-          farm: "TerpValley 🏜️",
-          promoEligible: true,
-          type: "Static",
-          image: "ProductICC.jpg",
-          video: "VideoICC.mov",
-          description:   " 🍍🥥 TropCherry — TERPVALLEY 🏜️\n\n Une sélection Static au profil sucré et fruité, inspirée des saveurs tropicales. TropCherry développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍍 Notes de mangue et de papaye\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant fruits exotiques, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🍍🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie Static\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. TropCherry se distingue par son profil gourmand et son inspiration tropicale. 🍍🥥🏖️💎",
-          tarifs: [
-            { weight: "3G", price: 50.0 },
-            { weight: "10G", price: 140.0 },
-          ],
-        },
+},  */
       ],
     },
     // ============================================================
@@ -707,6 +586,134 @@ document.addEventListener("DOMContentLoaded", function () {
       image: "CategFrozen.png", // Ton image de catégorie Weed
 
       products: [
+        {
+          id: "Permanant maker🍬🇺🇸",
+          flag: "🇲🇦",
+          name: "Permanant maker🍬🇺🇸",
+          farm: "TerpValley 🏜️",
+          promoEligible: true,
+          type: "FROZEN",
+          image: "ProductPM.png",
+          video: "VideoPM.mp4",
+          description:   "🍬🇺🇸 PERMANANT MAKER — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs gourmandes américaines. Permanant Maker développe une identité aromatique riche, mêlant notes candy, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍬 Notes sucrées et candy\n 🍓 Fruits rouges et baies\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant candy, fruits rouges et nuances crémeuses. Des notes résineuses et boisées viennent compléter cette composition, rappelant les profils gourmands américains. 🍬🍓\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur candy, nuances fruitées et profondeur résineuse. Permanant Maker se distingue par son profil gourmand et son inspiration américaine. 🍬🇺🇸💎",
+          tarifs: [
+            { weight: '5G', price: 70.00 },
+            { weight: '10G', price: 120.00 },
+            { weight: '25G', price: 250.00 },
+          ],
+        },
+        {
+          id: "MelonZ 🍈🍭",
+          flag: "🇲🇦",
+          name: "MelonZ 🍈🍭",
+          farm: "TerpValley 🏜️",
+          promoEligible: true,
+          type: "FROZEN",
+          image: "ProductMZ.png",
+          video: "VideoMZ.mp4",
+          description:   "🍈🍭 MELONZ — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs gourmandes de la pastèque et du melon. MelonZ développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍈 Notes sucrées de melon\n 🍉 Pastèque fraîche et juteuse\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant melon, pastèque et nuances crémeuses. Des notes résineuses et boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🍈🍉\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. MelonZ se distingue par son profil gourmand et son inspiration estivale. 🍈🍭💎",
+          tarifs: [
+            { weight: '5G', price: 70.00 },
+            { weight: '10G', price: 120.00 },
+            { weight: '25G', price: 250.00 },
+          ],
+        },
+        {
+          id: "GMO 🧄🧅⛽️",
+          flag: "🇲🇦",
+          name: "GMO 🧄🧅⛽️",
+          farm: "TerpValley 🏜️",
+          promoEligible: true,
+          type: "FROZEN",
+          image: "ProductGMO.png",
+          video: "VideoGMO.mp4",
+          description:   " 🧄🧅 GMO — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil puissant et résineux, inspirée des saveurs intenses de l’ail et de l’oignon. GMO développe une identité aromatique riche, mêlant notes terreuses, touches épicées et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🧄 Notes d’ail et d’oignon\n 🌿 Fond terreux et résineux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d’une ouverture puissante et résineuse, associant ail, oignon et nuances terreuses. Des notes boisées viennent compléter cette composition, rappelant les profils intenses et authentiques. 🧄🧅\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et intense\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe puissance aromatique, nuances terreuses et profondeur résineuse. GMO se distingue par son profil intense et son inspiration authentique. 🧄🧅⛽️💎",
+          tarifs: [
+              { weight: '5G', price: 70.00 },
+              { weight: '10G', price: 120.00 },
+              { weight: '25G', price: 250.00 },
+          ],
+        },
+        {
+          id: "Maracuya 🥭🌴🏖️",
+          flag: "🇲🇦",
+          name: "Maracuya 🥭🌴🏖️",
+          farm: "TerpValley 🏜️",
+          promoEligible: true,
+          type: "FROZEN",
+          image: "ProductM.png",
+          video: "VideoM.mp4",
+          description:   " 🥭🌴🏖️ Maracuya — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs tropicales. Maracuya développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🥭 Notes de maracuya\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant maracuya, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🥭🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Maracuya se distingue par son profil gourmand et son inspiration tropicale. 🥭🌴🏖️💎",
+          tarifs: [
+                         { weight: '5G', price: 70.00 },
+              { weight: '10G', price: 120.00 },
+              { weight: '25G', price: 250.00 },
+          ],
+        },
+        {
+          id: "MaroccanPeach 🇲🇦🍑🤤",
+          flag: "🇲🇦",
+          name: "MaroccanPeach 🇲🇦🍑🤤",
+          farm: "TerpValley 🏜️",
+          promoEligible: true,
+          type: "FROZEN",
+          image: "ProductMP.png",
+          video: "VideoMP.mov",
+          description:   " 🍑🍑 MaroccanPeach — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs marocaines. MaroccanPeach développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍑 Notes de pêche marocaine\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant pêche, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🍑🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. MaroccanPeach se distingue par son profil gourmand et son inspiration tropicale. 🍑🌴🏖️💎",
+          tarifs: [
+              { weight: '5G', price: 70.00 },
+              { weight: '10G', price: 120.00 },
+              { weight: '25G', price: 250.00 },
+          ],
+        },
+        {
+          id: "Fanta 🥤🧡",
+          flag: "🇲🇦",
+          name: "Fanta 🥤🧡",
+          farm: "TerpValley 🏜️",
+          promoEligible: true,
+          type: "FROZEN",
+          image: "ProductF.png",
+          video: "VideoF.mp4",
+          description:   " 🥤🧡 FANTA — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs de la célèbre boisson Fanta. Fanta développe une identité aromatique riche, mêlant notes d’agrumes, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🥤 Notes d’orange et d’agrumes\n 🍬 Douceur sucrée et candy\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant agrumes, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🥤🍊\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Fanta se distingue par son profil gourmand et son inspiration estivale. 🥤🧡💎",
+          tarifs: [
+              { weight: '5G', price: 70.00 },
+              { weight: '10G', price: 120.00 },
+              { weight: '25G', price: 250.00 },
+          ],
+        },
+        {
+          id: "sb x gold cherry 🍊🍒🟣✨",
+          flag: "🇲🇦",
+          name: "sb x gold cherry 🍊🍒🟣✨",
+          farm: "TerpValley 🏜️",
+          promoEligible: true,
+          type: "FROZEN",
+          image: "ProductSBG.png",
+          video: "VideoSBG.mp4",
+          description:   " 🍊🍒🟣✨ sb x gold cherry — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs de la célèbre boisson Fanta. Fanta développe une identité aromatique riche, mêlant notes d’agrumes, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍊 Notes d’orange et d’agrumes\n 🍒 Douceur sucrée et candy\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture sucrée et fruitée, associant agrumes, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils gourmands estivaux. 🍊🍒\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. Fanta se distingue par son profil gourmand et son inspiration estivale. 🍊🍒🟣✨",
+          tarifs: [
+              { weight: '5G', price: 70.00 },
+              { weight: '10G', price: 120.00 },
+              { weight: '25G', price: 250.00 },
+          ],
+        },
+        {
+          id: "ICC x TropCherry🍦🍒",
+          flag: "🇲🇦",
+          name: "ICC x TropCherry🍦🍒",
+          farm: "TerpValley 🏜️",
+          promoEligible: true,
+          type: "FROZEN",
+          image: "ProductICC.jpg",
+          video: "VideoICC.mov",
+          description:   " 🍍🥥 TropCherry — TERPVALLEY 🏜️\n\n Une sélection FROZEN au profil sucré et fruité, inspirée des saveurs tropicales. TropCherry développe une identité aromatique riche, mêlant notes fruitées, touches crémeuses et fond résineux. 🇲🇦💎✨\n\n 👃 Profil aromatique :\n 🍍 Notes de mangue et de papaye\n 🌴 Tropicalité et fraîcheur\n 🍦 Crème douce et vanillée\n 🌿 Fond résineux et terreux\n 🪵 Accents boisés subtils\n 🔥 Finition aromatique persistante\n\n 🌈 Signature aromatique :\n Un profil imaginé autour d'une ouverture tropicale et fruitée, associant fruits exotiques, nuances crémeuses et profondeur résineuse. Des notes boisées viennent compléter cette composition, rappelant les profils tropicaux authentiques. 🍍🌴\n\n 🧤 Texture & présentation :\n 💎 Catégorie FROZEN\n 🇲🇦 Inspiration marocaine\n 🌿 Univers résineux et authentique\n ✨ Présentation soignée\n 👑 Identité premium et gourmande\n\n 🏆 Le verdict :\n Une identité élégante et pleine de caractère, qui associe douceur fruitée, nuances crémeuses et profondeur résineuse. TropCherry se distingue par son profil gourmand et son inspiration tropicale. 🍍🥥🏖️💎",
+          tarifs: [
+              { weight: '5G', price: 70.00 },
+              { weight: '10G', price: 120.00 },
+              { weight: '25G', price: 250.00 },
+          ],
+        },
          {
           id: "Dulce De Uva",
           flag: "🇲🇦",
@@ -802,7 +809,7 @@ document.addEventListener("DOMContentLoaded", function () {
       image: "Categ3X.png", // Ton image de catégorie Weed
 
       products: [
-         {
+         /* {
           id: "Peach Oz ⭐",
           flag: "🇲🇦",
           name: "Peach Oz ⭐",
@@ -839,7 +846,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "50G", price: 250.0 },
             { weight: "100G", price: 400.0 },
           ],
-        },
+        }, */
        
       ],
     },
