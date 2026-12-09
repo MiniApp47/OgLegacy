@@ -156,6 +156,40 @@ document.addEventListener("DOMContentLoaded", function () {
       image: "CategJauneUsa.png", // Ton image de catégorie Weed
 
       products: [
+           {
+                    id: 'BLUE LOBSTER 🦞💙',
+                    flag: '🇺🇸',
+                    name: 'BLUE LOBSTER 🦞💙',
+                    farm: '🌾 WEST COAST MOUSSE',
+                    promoEligible: true,
+                    type: 'JauneUsa',
+                    image: 'ProductBlueL.png', 
+                    video: 'VideoBlueL.mov',
+                    description: 'Une variété lourde qui mélange parfaitement le côté fruité sucré et le gaz puissant typique des grosses génétiques US 🇺🇸🔥\n Le Blue Lobster en jaune mousseux envoie un profil très riche avec une fumée épaisse et ultra savoureuse 😮‍💨💨\n\n 👃 Profil aromatique :\n Dès l’ouverture, t’as une grosse odeur berry sucrée avec des notes crémeuses et un fond bien gassy ⛽️🫐🍬\n Le tout accompagné d’une petite touche marine/funky typique du Blue Lobster qui lui donne une vraie identité premium.\n\n 👅 Goût :\n En bouche c’est hyper gras et intense 🔥\n Tu sens les fruits bleus sucrés, une crème légère et surtout une finition diesel/gaz qui reste collée au palais longtemps 😵‍💫💨\n Très complexe et très propre à la combustion.\n\n 💥 Effets :\n Défonce lourde et euphorique au début avant de laisser place à une relaxation profonde 🧠💥\n Parfait pour les amateurs de produits qui cognent vraiment fort tout en gardant un goût incroyable.\n⭐️ Texture mousseuse premium\n⭐️ Très gros terps US\n⭐️ Fumée épaisse et savoureuse\n⭐️ Effet puissant et longue durée 🦞🔥',
+                    tarifs: [
+                        { weight: '9G', price: 50.00 },
+                        { weight: '25G', price: 120.00 },
+                        { weight: '50G', price: 200.00 },
+                        { weight: '100G', price: 350.00 },
+                    ]
+                },
+         {
+                    id: 'White truffle 🍄',
+                    flag: '🇺🇸',
+                    name: 'White truffle 🍄',
+                    farm: '🌾 WEST COAST MOUSSE',
+                    promoEligible: true,
+                    type: '3xFiltre',
+                    image: 'ProductWT.jpg',
+                    video:'VideoWT.mp4',
+                      description: '🍄🤍 WHITE TRUFFLE — WEST COAST MOUSSE 🤍🍄\n\n Une mousse premium au profil profond, crémeux et raffiné. White Truffle se distingue par son mélange de notes terreuses, boisées et légèrement gazeuses, accompagné d’une douceur gourmande qui apporte beaucoup de rondeur à l’ensemble. 🇺🇸🔥\n\n 👃 Profil aromatique :\n 🍄 Notes terreuses et boisées\n 🌰 Noisette et fruits à coque\n 🍦 Fond crémeux et vanillé\n 🌿 Légère touche végétale\n ⛽ Finition gazeuse discrète\n\n 👅 Goût :\n En bouche, l’attaque est ronde et crémeuse, avec des saveurs de noisette grillée et de sous-bois. Une douceur légèrement vanillée apparaît ensuite, avant de laisser place à une finale plus profonde, terreuse et gassy qui reste longtemps sur le palais. 😮‍💨🍄\n\n 💛 Texture & qualité :\n ☁️ Mousseuse et homogène\n 🤲 Souple et facile à travailler\n ✨ Profil aromatique riche\n 🔥 Fumée dense et savoureuse\n 💎 Finition premium West Coast\n\n 🏆 Le verdict :\n White Truffle est une sélection élégante et pleine de caractère, idéale pour les amateurs de profils crémeux, terreux et légèrement gazeux. Une mousse raffinée qui change des saveurs fruitées classiques. 🍄🤍⛽🔥',
+                      tarifs: [
+                        { weight: '9G', price: 50.00 },
+                        { weight: '25G', price: 120.00 },
+                        { weight: '50G', price: 200.00 },
+                        { weight: '100G', price: 350.00 },
+                    ]
+                },
        /*  {
           id: "BISCOTTI 🍪",
           flag: "🇺🇸",
@@ -505,7 +539,7 @@ document.addEventListener("DOMContentLoaded", function () {
                         { weight: '100G', price: 850.00 },
                     ],
         },
-         {
+        /*  {
           id: "BlueBerry🇺🇸",
           flag: "🇺🇸",
           name: "BlueBerry 🫐💜🇺🇸",
@@ -523,7 +557,7 @@ document.addEventListener("DOMContentLoaded", function () {
                         { weight: '50G', price: 450.00 },
                         { weight: '100G', price: 850.00 },
                     ],
-        },
+        }, */
          {
           id: "Seven Leaves🇺🇸",
           flag: "🇺🇸",
@@ -787,7 +821,7 @@ document.addEventListener("DOMContentLoaded", function () {
               { weight: '25G', price: 250.00 },
                   ],
         },
-         {
+        /*  {
           id: "Mandarina",
           flag: "🇺🇸",
           name: "Mandarina 🍊",
@@ -803,7 +837,7 @@ document.addEventListener("DOMContentLoaded", function () {
               { weight: '10G', price: 120.00 },
               { weight: '25G', price: 250.00 },
                   ],
-        },
+        }, */
           {
           id: "Frosty",
           flag: "🇺🇸",
@@ -900,7 +934,7 @@ document.addEventListener("DOMContentLoaded", function () {
       image: "CategHash.png", // Ton image de catégorie Weed
 
       products: [
-         {
+        /*  {
           id: "DBZ ",
           flag: "🇲🇦",
           name: "DBZ ⛩️",
@@ -917,7 +951,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "50g", price: 220.0 },
             { weight: "100g", price: 350.0 },
           ],
-        },
+        }, */
          {
           id: "Jaune Mousseux 🌰",
           flag: "🇲🇦",
