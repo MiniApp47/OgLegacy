@@ -921,7 +921,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       products: [
 
-         {
+      /*    {
           id: "runtz",
           flag: "🇲🇦",
           name: "Runtz 🍓",
@@ -939,7 +939,7 @@ document.addEventListener("DOMContentLoaded", function () {
             { weight: "50G", price: 250.0 },
             { weight: "100G", price: 400.0 },
           ],
-        },
+        }, */
          /* {
           id: "Peach Oz ⭐",
           flag: "🇲🇦",
