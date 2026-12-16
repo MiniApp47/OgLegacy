@@ -415,22 +415,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
       products: [
         {
-          id: "SnoBalls 🍫",
-          flag: "🇲🇦",
-          name: "SnoBalls 🍫",
-          farm: "🌾 No Farm 🌾",
-          promoEligible: true,
-          type: "STATIC",
-          image: "ProductSNO.png",
-          video: "VideoSNO.mp4",
-          description:
-            "🍫🐻 SNO BALLS — PREMIUM 🐻🍫\n\nUne sélection Static Sift au profil aromatique gourmand et chocolaté, inspirée des meilleures génétiques marocaines. Sno Balls se distingue par son équilibre entre douceur, notes résineuses et caractère légèrement épicé, offrant une expérience premium pour les amateurs de résines authentiques. 🇲🇦💎✨\n\n👃 Profil aromatique :\n🍫 Notes chocolatées et gourmandes\n🌰 Nuances de noisette et fruits à coque\n🍯 Touches sucrées et légèrement miellées\n🌿 Fond végétal et résineux\n🪵 Accents boisés et terreux\n🔥 Finition aromatique profonde\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture douce et gourmande, associant chocolat, noisette et nuances sucrées. Des notes boisées et résineuses viennent compléter cette composition, rappelant les profils traditionnels marocains. 🐻🍫\n\n🧤 Texture & présentation :\n💎 Catégorie Static Sift\n🐻 Format original et reconnaissable\n🇲🇦 Inspiration marocaine\n🌿 Univers résineux et authentique\n✨ Présentation soignée\n👑 Identité premium et raffinée\n\n🏆 Le verdict :\nUne identité élégante et pleine de caractère, qui associe douceur chocolatée, nuances boisées et profondeur résineuse. Sno Balls se distingue par son format original et son inspiration marocaine traditionnelle. 🐻🧤🇲🇦💎",
-          tarifs: [
-            { weight: "5G", price: 80.0 },
-            { weight: "10G", price: 150.0 },
-          ],
-        },
-        {
           id: "92 Static 🐻",
           flag: "🇲🇦",
           name: "92 Static 🐻",
@@ -442,8 +426,8 @@ document.addEventListener("DOMContentLoaded", function () {
           description:
             "🐻 92 STATIC — PREMIUM 🐻\n\nUne sélection Static Sift au profil aromatique riche et complexe, inspirée des meilleures génétiques marocaines. 92 Static se distingue par son équilibre entre douceur, notes résineuses et caractère légèrement épicé, offrant une expérience premium pour les amateurs de résines authentiques. 🇲🇦💎✨\n\n👃 Profil aromatique :\n🍯 Notes sucrées et légèrement miellées\n🌰 Nuances de noisette et fruits à coque\n🍫 Touches chocolatées gourmandes\n🌿 Fond végétal et résineux\n🪵 Accents boisés et terreux\n🔥 Finition aromatique profonde\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture douce et gourmande, associant miel, noisette et nuances chocolatées. Des notes boisées et résineuses viennent compléter cette composition, rappelant les profils traditionnels marocains. 🐻🍯\n\n🧤 Texture & présentation :\n💎 Catégorie Static Sift\n🐻 Format original et reconnaissable\n🇲🇦 Inspiration marocaine\n🌿 Univers résineux et authentique\n✨ Présentation soignée\n👑 Identité premium et raffinée\n\n🏆 Le verdict :\nUne identité élégante et pleine de caractère, qui associe douceur miellée, nuances boisées et profondeur résineuse. 92 Static se distingue par son format original et son inspiration marocaine traditionnelle. 🐻🧤🇲🇦💎",
           tarifs: [
-            { weight: "5G", price: 80.0 },
-            { weight: "10G", price: 150.0 },
+            { weight: "5G", price: 70.0 },
+            { weight: "10G", price: 120.0 },
           ],
         },
          {
@@ -968,6 +952,25 @@ document.addEventListener("DOMContentLoaded", function () {
       image: "Categ3X.png", // Ton image de catégorie Weed
 
       products: [
+         {
+          id: "SnoBalls 🍫",
+          flag: "🇲🇦",
+          name: "SnoBalls 🍫",
+          farm: "🌾 No Farm 🌾",
+          promoEligible: true,
+          type: "3xFiltre",
+          image: "ProductSNO.png",
+          video: "VideoSNO.mp4",
+          description:
+            "🍫❄️ SNOBALLS — 3X FILTRE PREMIUM ❄️🍫\n\nUne sélection 3X Filtre à l'identité gourmande, chocolatée et raffinée. SnoBalls évoque un univers aromatique profond, mêlant notes sucrées, touches crémeuses et fond résineux. Une signature inspirée du savoir-faire marocain. 🇲🇦✨\n\n👃 Profil aromatique :\n🍫 Notes chocolatées et gourmandes\n🍬 Douceur sucrée et candy\n🍦 Fond légèrement crémeux\n🌿 Nuances végétales subtiles\n🪵 Petite touche boisée\n\n🌈 Signature aromatique :\nUn profil imaginé autour d'une ouverture douce et chocolatée, accompagnée de nuances sucrées et crémeuses. L'ensemble rappelle un dessert gourmand, raffiné et équilibré. 🍫🍬\n\n✨ Texture & présentation :\n💎 Sélection 3X Filtre premium\n🤲 Univers résineux et authentique\n🇲🇦 Inspiration marocaine\n👑 Identité gourmande et élégante\n🔥 Finition soignée et expressive\n\n🏆 Le verdict :\nUne 3X Filtre élégante qui associe douceur chocolatée, nuances crémeuses et profondeur aromatique dans un univers gourmand. 🍫❄️🔥",
+          tarifs: [
+            { weight: "5G", price: 50.0 },
+            { weight: "10G", price: 80.0 },
+            { weight: "20G", price: 140.0 },
+            { weight: "50G", price: 250.0 },
+            { weight: "100G", price: 400.0 },
+          ],
+        },
 
       /*    {
           id: "runtz",
